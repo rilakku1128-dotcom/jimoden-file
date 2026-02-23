@@ -1,0 +1,78 @@
+@charset "UTF-8";
+/* -----------------------------------------------------------
+
+terms
+
+----------------------------------------------------------- */
+.terms-of-service {
+  padding: clamp(1.875rem, 0.75rem + 4.8vw, 3.75rem) 20px 150px;
+  margin: 0 auto;
+  max-width: 1000px;
+}
+.terms-of-service h1 {
+  font-weight: bold;
+  margin-bottom: 30px;
+  font-size: var(--fz24);
+  border-bottom: 1px solid var(--color-main);
+}
+.terms-of-service h2 {
+  margin: 2rem 0;
+  font-size: var(--fz22);
+  font-weight: bold;
+  color: var(--color-main);
+}
+.terms-of-service ol,
+.terms-of-service ul {
+  padding-left: 1.5em;
+  margin: 30px 0;
+}
+.terms-of-service ol > li {
+  list-style: decimal;
+}
+.terms-of-service ul li {
+  list-style: disc;
+}
+.terms-of-service .indent-1em {
+  padding-left: 1em;
+}
+.terms-of-service .indent-1em > li {
+  text-indent: -1em;
+  list-style: none;
+}
+.terms-of-service .indent-3em {
+  padding-left: 3em;
+}
+.terms-of-service .indent-3em > li {
+  text-indent: -3em;
+  list-style: none;
+}
+/* terms-footer
+-------------------------------------------*/
+.terms-footer {
+  text-align: center;
+  margin: 0 auto;
+  padding: 60px 20px 40px;
+  background: #ddd;
+}
+.terms-footer .link-list {
+  display: flex;
+  justify-content: center;
+}
+.terms-footer .link-list li {
+  font-size: clamp(var(--fz12), 0.525rem + 0.96vw, var(--fz18));
+}
+.terms-footer .link-list li:not(:first-child) {
+  margin-left: 20px;
+  border-left: 1px solid #ccc;
+  padding-left: 20px;
+}
+.terms-footer .footer-logo {
+  width: clamp(4.813rem, 1.7rem + 13.28vw, 10rem);
+  display: block;
+  margin: 40px auto 0;
+}
+.terms-footer .copyright {
+  text-align: center;
+  margin-top: 40px;
+  font-size: var(--fz12);
+}

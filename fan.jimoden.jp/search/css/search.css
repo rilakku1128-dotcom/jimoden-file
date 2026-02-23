@@ -1,0 +1,191 @@
+@charset "UTF-8";
+/* -----------------------------------------------------------
+
+css for /search
+
+----------------------------------------------------------- */
+
+/*----- コンテンツ量少なくてもfooterが浮かないようにする -----*/
+html,
+body {
+  min-height: 100vh;
+}
+body {
+  display: flex;
+  flex-direction: column;
+}
+footer {
+  margin-top: auto;
+}
+body {
+  background: var(--color-base);
+}
+
+/* search-container */
+.search-container {
+  background: var(--color-base);
+  padding: 30px 0;
+}
+.search-container .ttl {
+  font-size: var(--fz20);
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+}
+/* .search-container .ttl-sub {
+  font-size: var(--fz16);
+  font-weight: bold;
+  text-align: center;
+} */
+
+/*----------------------------------------------------------------
+
+都道府県選択ページ
+
+-----------------------------------------------------------------*/
+/* 地域ブロック */
+#search .search-container .search-area {
+  padding: 20px 0 30px;
+  text-align: center;
+  border-top: 1px solid var(--color-main);
+}
+/* 地域のタイトル */
+#search .search-container .area-ttl {
+  font-weight: bold;
+  margin: 0 0 1em;
+  color: var(--color-main);
+  font-size: var(--fz20);
+}
+/* 都道府県リスト */
+#search .search-container .area-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  width: fit-content;
+  margin: 0 auto;
+}
+#search .search-container .area-list li {
+  font-weight: bold;
+}
+#search .search-container .area-list a,
+#search .search-container .area-list span {
+  padding: 0.3em 0.75em;
+  border-radius: 999px;
+  border: 2px solid var(--color-main);
+  display: block;
+}
+/* リンク */
+#search .search-container .area-list a {
+  background: white;
+  color: var(--color-main);
+}
+/* 非リンク */
+#search .search-container .area-list span {
+  background: #ddd;
+  border-color: #bbb;
+  color: #999;
+}
+
+/*----------------------------------------------------------------
+
+都道府県別業者リストのページ
+
+-----------------------------------------------------------------*/
+/* 戻るリンク */
+#search-prefecture .back-link {
+  text-decoration: underline;
+  color: var(--color-main);
+  position: relative;
+  padding-left: 1.5em;
+}
+#search-prefecture .back-link::before {
+  content: "";
+  display: inline-block;
+  height: 1.5em;
+  width: 1.5em;
+  background: url('data:image/svg+xml;charset=UTF-8,<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 24 24"><path fill="%230a5bc4" d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z" /></svg>') no-repeat center center;
+  position: absolute;
+  left: 0;
+}
+#search-prefecture .contractor-item {
+  background: white;
+  text-align: left;
+  border-radius: 1em;
+}
+#search-prefecture .contractor-item:not(:first-of-type) {
+  margin-top: 20px;
+}
+#search-prefecture .contractor-item a {
+  display: block;
+  padding: 2em 4em 2em 2em;
+  position: relative;
+}
+#search-prefecture .contractor-item a::after {
+  content: "";
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  border-right: 3px solid var(--color-main);
+  border-bottom: 3px solid var(--color-main);
+  transform: rotate(-45deg);
+  margin: 5px;
+  position: absolute;
+  right: 1em;
+  top: 50%;
+}
+#search-prefecture .contractor-item .name {
+  color: var(--color-main);
+  font-weight: bold;
+  /* font-size: 24px 22px; */
+  font-size: clamp(1.375rem, 1.3rem + 0.32vw, 1.5rem);
+  display: inline-block;
+  margin-right: 0.5em;
+}
+#search-prefecture .contractor-item .address {
+  color: #999;
+  display: inline-block;
+}
+#search-prefecture .contractor-item .person {
+  text-align: center;
+}
+#search-prefecture .contractor-item .column {
+  display: flex;
+  gap: 2em;
+  margin-top: 1em;
+}
+#search-prefecture .contractor-item .pic {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+#search-prefecture .contractor-item .pic img {
+  object-fit: cover;
+}
+#search-prefecture .contractor-item .caption {
+  font-size: 0.9em;
+}
+#search-prefecture .contractor-item .area-heading {
+  background: var(--color-main);
+  color: white;
+  display: inline-block;
+  padding: 0 1em;
+  border-radius: 1em;
+}
+#search-prefecture .contractor-item .area-box {
+  padding: 0.5em 0 0;
+  font-weight: 500;
+}
+@media screen and (max-width: 430px) {
+  #search-prefecture .contractor-item .name {
+    display: block;
+    margin-right: 0;
+  }
+  #search-prefecture .contractor-item .address {
+    display: block;
+  }
+  #search-prefecture .contractor-item .column {
+    flex-direction: column;
+    align-items: center;
+  }
+}

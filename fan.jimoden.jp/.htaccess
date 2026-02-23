@@ -1,0 +1,70 @@
+Options -Indexes
+
+# エラーページの指定
+ErrorDocument 404 /404.php
+ErrorDocument 500 /500.php
+
+RewriteEngine On
+
+# ---------------------------------------------------------
+# 1) HTTP → HTTPS へリダイレクト
+# ---------------------------------------------------------
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+
+# ---------------------------------------------------------
+# 2) key-nex の旧URL → 新URL（301）
+#    ※ 404判定よりも前に必ず置くこと
+# ---------------------------------------------------------
+
+# ディレクトリトップ
+RewriteRule ^key-nex/?$ /contractor/aichi/key-nex/ [R=301,L]
+
+# 各ページ（html → php）
+RewriteRule ^key-nex/area\.html$ /contractor/aichi/key-nex/area.php [R=301,L]
+RewriteRule ^key-nex/company\.html$ /contractor/aichi/key-nex/company.php [R=301,L]
+RewriteRule ^key-nex/flow\.html$ /contractor/aichi/key-nex/flow.php [R=301,L]
+RewriteRule ^key-nex/line\.html$ /contractor/aichi/key-nex/line.php [R=301,L]
+RewriteRule ^key-nex/price\.html$ /contractor/aichi/key-nex/price.php [R=301,L]
+
+# mail.html → contact.php（ファイル名変更）
+RewriteRule ^key-nex/mail\.html$ /contractor/aichi/key-nex/contact.php [R=301,L]
+
+
+# ---------------------------------------------------------
+# 3) / なしを / ありに統一（ディレクトリ正規化）
+# ---------------------------------------------------------
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_URI} !/$
+RewriteRule (.*) %{REQUEST_URI}/ [R=301,L]
+
+
+# ---------------------------------------------------------
+# 4) index.html / index.php を / に統一
+# ---------------------------------------------------------
+
+# トップページ index
+RewriteCond %{THE_REQUEST} /index\.(html|php) [NC]
+RewriteRule ^index\.(html|php)$ / [R=301,L]
+
+# サブディレクトリ内の index
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+(.+/)index\.(html|php)\s [NC]
+RewriteRule ^(.+/)index\.(html|php)$ /$1 [R=301,L]
+
+
+# ---------------------------------------------------------
+# 5) 物理ディレクトリだが index が無い → 404
+# ---------------------------------------------------------
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_FILENAME}/index.html !-f
+RewriteCond %{REQUEST_FILENAME}/index.php !-f
+RewriteRule ^(.+)$ /404.php [L,R=404]
+
+
+# ---------------------------------------------------------
+# 6) ファイルもディレクトリも存在しない → 404
+# ---------------------------------------------------------
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule .* /404.php [L,R=404]

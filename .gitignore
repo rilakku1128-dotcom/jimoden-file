@@ -1,0 +1,27 @@
+# OneDrive / 同期用
+_notes/
+.tmp.driveupload/
+*.dwsync.xml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディタ・IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ログ・一時ファイル
+*.log
+*.tmp
+*.temp
+*.cache
+
+# 環境・設定（秘密情報を含む場合）
+.env
+.env.local
+*.pem

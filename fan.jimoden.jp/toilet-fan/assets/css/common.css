@@ -1,0 +1,384 @@
+@charset "UTF-8";
+@font-face {
+  font-family: "Jost";
+  font-weight: 500;
+  font-display: swap;
+  src:
+    url("../font/jostmedium.woff2")format("woff2"), url("../font/jostmedium.woff")format("woff");
+}
+@font-face {
+  font-family: "Jost";
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url("../fonts/jostbold.woff2")format("woff2"), url("../fonts/jostbold.woff")format("woff");
+}
+@font-face {
+  font-family: "Noto Sans JP";
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url("../fonts/NotoSansJP-Regular.woff")format("woff");
+}
+@font-face {
+  font-family: "Noto Sans JP";
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url("../fonts/NotoSansJP-Bold.woff")format("woff");
+}
+@font-face {
+  font-family: "Zen";
+  font-weight: 600;
+  font-display: swap;
+  src:
+    url("../fonts/NotoSansJP-Bold.woff")format("woff");
+}
+@font-face {
+  font-family: "Zen";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../font/ZenKakuGothicNewBold.woff2")format("woff2"), url("../fonts/ZenKakuGothicNewBold.woff")format("woff");
+}
+/* CSS Document */
+html {
+  font-size: 62.5%; /* 16px * 62.5% = 10px = 1rem */
+  width: 100%;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  color: #333; /* RGB */
+  font-family: 'Jost', 'Noto Sans JP', 'Zen Kaku Gothic New', sans-serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 1.7;
+  margin: 0 auto;
+}
+h2 {
+  font-size: 4.0rem;
+  font-weight: 600;
+  padding: 90px 0 60px;
+  text-align: center;
+}
+h2 span {
+  font-size: 2.4rem;
+}
+h3 {
+  font-size: 3.2rem;
+}
+h4 {
+  font-size: 2.4rem;
+  line-height: 1.5;
+}
+a {
+  text-decoration: none;
+  color: #222;
+  text-align: center;
+}
+@media(max-width:960px) {
+  h2 {
+    font-size: 2.8rem;
+    line-height: 4.2rem;
+    padding: 90px 15px 50px;
+  }
+  h2 span {
+    font-size: 1.4rem;
+    line-height: 2.1rem;
+  }
+  h3 {
+    font-size: 2.4rem;
+    line-height: 3.6rem;
+  }
+  h4 {
+    font-size: 2.0rem;
+    line-height: 3.0rem;
+  }
+}
+.hover_btn:hover {
+  opacity: 0.5;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.blue {
+  color: #037DD5;
+}
+/*PCヘッダーここから*/
+body {
+  position: relative;
+}
+@media(min-width:900px) {
+  .header_menu_sp {
+    display: none;
+  }
+  .header {
+    background-color: #59a7df;
+    height: 77px;
+    width: 100%;
+    margin: 0 auto;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+  }
+  .header {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+    font-weight: 600;
+  }
+  .logo_menu {
+    width: 800px;
+    display: flex;
+  }
+	.logo_menu a{
+		color:#ffffff;
+	}
+  .header_cv_btn {
+    font-size: 1.6rem;
+    background-color: #FDE000;
+    padding: 15px 35px;
+    border-radius: 30px;
+    /*margin-left: auto;*/
+    width: 215px;
+    display: inline-block;
+  }
+  .header ul {
+    display: flex;
+  }
+  .header ul li {
+    font-size: 1.8rem;
+    padding-right: 85px;
+    line-height: 3.9rem;
+  }
+  .jimokan_icon {
+    width: 4.8%;
+    padding-right: 20px;
+  }
+  .jimokan_logo {
+    width: 18%;
+    padding-right: 50px;
+  }
+}
+/*PCヘッダーここまで*/
+/*humberger_menu　ここから*/
+@media(max-width:900px) {
+  .header {
+    display: none;
+  }
+  .navtext-container img {
+    padding-left: 15px;
+  }
+  .header_menu_sp {
+    background-color: #59a7df;
+    position: fixed;
+    width: 100%;
+    height: 52px;
+    font-weight: 600;
+    z-index: 9999;
+  }
+  /* Nav items */
+  .menu {
+    list-style: none;
+    position: absolute;
+    width: 100%;
+    height: auto;
+    top: 0;
+    margin-top: 52px;
+    padding: 20px 0 10px 0;
+    clear: both;
+    background-color: #59A7DF;
+    transition: 0.3192s cubic-bezier(0.04, 0.04, 0.12, 0.96) 0.1008s;
+    transform: scale(1, 0);
+    transform-origin: top;
+  }
+  /* Hamburger menu button */
+  .menu-btn:checked ~ .menu {
+    transform: scale(1, 1);
+    transform-origin: top;
+    transition: 0.3192s cubic-bezier(0.04, 0.04, 0.12, 0.96) 0.1008s;
+  }
+  /* Hamburger menbu text */
+  .menu li a {
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #333333;
+    opacity: 0;
+    transition: 0.5s;
+    line-height: 20px;
+    border-left: 4px solid #93C5E8;
+    margin-left: 20px;
+    padding-left: 12px;
+    height: 20px;
+  }
+  .menu li {
+    background-color: #ffffff;
+    border-radius: 13px;
+    /*padding: 15px 0;*/
+    margin: 20px auto;
+    opacity: 0;
+    transition: 0.5s;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    width: 85%;
+  }
+  .menu-btn:checked ~ .menu a, .menu-btn:checked ~ .menu li {
+    opacity: 1;
+    transition: 0.3192s cubic-bezier(0.04, 0.04, 0.12, 0.96) 0.2s;
+  }
+  .menu-btn {
+    display: none;
+  }
+  .menu-icon {
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    cursor: pointer;
+    padding: 24px 14px;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  }
+  .navicon {
+    background: #ffffff;
+    display: block;
+    height: 3px;
+    width: 26px;
+    border-radius: 3px;
+    position: relative;
+    transition: 0.3192s cubic-bezier(0.04, 0.04, 0.12, 0.96) 0.1008s;
+  }
+  .navicon:before, .navicon:after {
+    content: "";
+    display: block;
+    height: 100%;
+    width: 100%;
+    border-radius: 3px;
+    position: absolute;
+    background: #ffffff;
+    transition: 0.3192s cubic-bezier(0.04, 0.04, 0.12, 0.96) 0.1008s;
+  }
+  .navicon:before {
+    top: 9px;
+  }
+  .navicon:after {
+    bottom: 9px;
+  }
+  /* Hamburger Menu Animation Start */
+  .menu-btn:checked ~ .menu-icon .navicon:before {
+    transform: rotate(-45deg);
+  }
+  .menu-btn:checked ~ .menu-icon .navicon:after {
+    transform: rotate(45deg);
+  }
+  .menu-btn:checked ~ .menu-icon:not(.steps) .navicon:before {
+    top: 0;
+  }
+  .menu-btn:checked ~ .menu-icon:not(.steps) .navicon:after {
+    bottom: 0;
+  }
+  .menu-btn:checked ~ .menu-icon .navicon {
+    background: rgba(0, 0, 0, 0);
+    transition: 0.2192s cubic-bezier(0.04, 0.04, 0.12, 0.96) 0.1008s;
+  }
+  /* Hamburger Menu Animation End */
+  /* Navbar Container */
+  .navtext-container {
+    width: 100%;
+    height: 52px;
+    position: absolute;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  /* Navbar Text */
+  .navtext {
+    position: absolute;
+    text-transform: uppercase;
+    color: #333;
+    /*letter-spacing: 4px;*/
+    font-size: 20px;
+  }
+  .header-cta-btn {
+    width: 210px;
+    height: 52px;
+    background-color: #FDE000;
+    border-radius: 26px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 70px auto 250px;
+    border-bottom: 5px solid #C3AD06;
+  }
+  .header-cta-btn:hover {
+    margin-top: 73px;
+    border-bottom: 1px solid #0686b2;
+    color: #fff;
+  }
+  .header-cta-btn a {
+    text-decoration: none;
+    padding-left: 35px;
+  }
+  .header-cta-btn img {
+    padding-right: 14px;
+  }
+  /*.header-menu-list{
+	margin-left:0;
+}*/
+}
+/*humberger_menu_ここまで*/
+/*PC_フッターここから*/
+footer {
+  background-color: #59A7DF;
+  padding-bottom: 70px;
+  background-image: radial-gradient(#73B3E6 5%, transparent 30%);
+  background-size: 30px 30px;
+}
+.footer_nav {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  color: #fff;
+  padding: 60px 0;
+}
+.footer_nav li {
+  border-left: 1px solid #fff;
+  padding-left: 60px;
+}
+.footer_nav li a {
+  text-decoration: none;
+  color: #ffffff;
+}
+.footer_nav li:first-child {
+  border-left: none;
+}
+small {
+  display: block;
+  text-align: center;
+  color: #fff;
+  font-size: 1.1rem;
+}
+@media(max-width:700px) {
+  .footer_nav {
+    width: 70%;
+    display: flex;
+    margin: 0 auto 30px;
+    border-bottom: 1px solid #ffffff;
+    padding: 60px 0 20px;
+    font-size: 1.2rem;
+    white-space: nowrap;
+    gap: 50px;
+  }
+  .footer_nav li {
+    border-style: none;
+    padding: 0;
+  }
+  small {
+    margin-bottom: 40px;
+  }
+}
+/*PC_フッターここまで*/

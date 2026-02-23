@@ -1,0 +1,627 @@
+@charset "UTF-8";
+/* CSS Document */
+/*PC_MVはここから*/
+.section-mv {
+    background: url("../images/bath-fan-mv-pc.jpg") 0 50% /contain no-repeat;
+    overflow: hidden;
+    width: 100%;
+    margin: auto;
+    /*  min-height: 100vh;*/
+    position: relative;
+  }
+  .section-mv:before {
+    content: "";
+    display: block;
+    padding-top: 62%;
+  }
+  .mv_blue {
+    color: #59A7DF;
+  }
+  .mv_heading span{
+      background-color:#ffffff;
+      box-shadow:10px 10px #59a7df;
+	  padding:0 3px;
+  }
+  .mv_heading {
+    position: absolute;
+    top: 23%;
+    left: 10%;
+    font-size: 6vw;
+    font-family: "Zen Kaku Gothic New", sans-serif;
+    font-weight: 800;
+    line-height: 1.9;
+  }
+@media(max-width:470px){
+.section-mv {
+  background: url("../images/bath-fan-mv-sp.jpg") 0 50% /contain no-repeat;
+  overflow: hidden;
+  width: 100vw;
+  /*margin: auto;*/
+background-size:100vw auto;
+  position: relative;
+}
+.section-mv:before {
+  content: "";
+  display: block;
+  padding-top: 160%;
+}
+.mv_blue {
+  color: #59A7DF;
+}
+.mv_heading span{
+      background-color:#ffffff;
+      box-shadow:5px 5px #59a7df;
+	  padding:3px 0;
+  }
+  .mv_heading {
+    position: absolute;
+    top: 20%;
+    left: 5%;
+    font-size: 9.5vw;
+    font-family: "Zen Kaku Gothic New", sans-serif;
+    font-weight: 600;
+    line-height: 2.6;
+  }
+}
+/*PC_MVはここまで*/
+/*PC_section-listここから */
+.section-list {
+  text-align: center;
+  width: 90%;
+  margin: 0 auto;
+}
+.section-list p {
+  display: inline-block;
+  font-size: 2.4rem;
+  font-weight: 600;
+  text-align: left;
+  padding: 120px 0 90px 0;
+	width:80%;
+}
+.section-list h2{
+  color: #037DD5;
+}
+.section-list ol {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 140px;
+}
+@media(max-width:900px){
+	.section-list p{
+		font-size:2.0rem;
+		padding:40px 0 0;
+	}
+	.section-list ol{
+		display:flex;
+		flex-direction:column;
+		flex-wrap:wrap;
+		align-items:center;
+	} 
+	.section-list ol li{
+		width:285px;
+	} 
+}
+/*PC_section-listここまで */
+/*PC_section-pointsここから */
+.section-points {
+  background-color: #59A7DF;
+  background-image:radial-gradient(#73B3E6 5%, transparent 30%);
+  background-size: 30px 30px;
+}
+.section-points h2 {
+  color: #fff;
+}
+.section-points h3 {
+  color: #037DD5;
+}
+.section-points h3 span {
+  color: #333;
+  font-size: 24px;
+}
+.sp_br{
+	display:none;
+}
+.section-points ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  margin: 0 auto;
+  list-style: none;
+  max-width: 1140px;
+  color: #333;
+  width: 90%;
+}
+.section-points ol li {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 0 20px 20px;
+  text-align: center;
+  width: 43%;
+  margin: 0 auto;
+  line-height: normal;
+}
+.section-points ol li p {
+  text-align: left;
+}
+.section-points ol li img {
+  width: 56%;
+  padding: 15px 0 10px;
+}
+.points_desc {
+  font-size: 2.4rem;
+  color: #fff;
+  width: 65%;
+  margin: 0 auto;
+  padding: 70px 0 150px;
+}
+@media(max-width:700px){
+	.sp_br{
+		display:block;
+	}
+.section-points ol {
+  gap:20px;
+}
+	.section-points ol li{
+		width:90%;
+	}
+	.section-points ol li img{
+	width:auto;	
+	}
+	.points_desc{
+		font-size:2.0rem;
+		width:90%;
+	}
+}
+/*PC_section-pointsここまで */
+/*PC_section-costここから */
+.section-cost {
+  text-align: center;
+  background-color: #E9F2F9;
+  margin: 0 auto;
+  padding-bottom: 80px;
+}
+.section-cost h2 {
+  color: #037DD5;
+}
+.cost_subttl {
+  font-size: 3.4rem;
+  font-weight: 600;
+	display:inline-block;
+  text-align: left;
+}
+.cost_construction_wrap {
+  display: flex;
+  align-items: center;
+  padding-top: 60px;
+  max-width: 1140px;
+  margin: 0 auto;
+  width: 90%;
+}
+.cost_construction_wrap_ttl {
+  color: #037DD5;
+  font-size: 3.0rem;
+  font-weight: 600;
+  margin-bottom: -30px;
+}
+.cost_construction_wrap_caption {
+  font-size: 2.4rem;
+}
+.cost_construction_wrap_left, .cost_construction_wrap_right {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 20px 30px;
+  margin: 0 auto;
+  text-align: left;
+  width: 37%;
+}
+.plus_icon {
+  width: 50px;
+  height: 100%;
+}
+.section-cost h3 {
+  padding: 90px 20px 40px;
+}
+.housing_complex_cost h4 {
+  padding:0 20px 0;
+}
+.cost_price_container {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  width: 80%;
+  margin: 0 auto;
+}
+.cost_price_wrap {
+  flex: 1;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 20px 30px;
+  text-decoration: none;
+}
+.cost_price_wrap-pipe{
+max-width:1140px;
+/*width:80%;*/
+margin:0 auto 20px;
+background-color: #fff;
+  border-radius: 20px;
+  padding: 20px 30px;
+  text-decoration: none;
+}
+.cost-price-wrap-pipe-container{
+	display:flex;
+	justify-content:space-around;
+	padding:20px 0 10px;
+}
+.text-left{
+	max-width:440px;
+	text-align:left;
+}
+.cost_price_wrap h4 {
+  color: #037DD5;
+}
+.cost_price_wrap_ttl {
+  font-size: 1.2rem;
+  text-align: left;
+}
+.cost_price_wrap_desc {
+  font-size: 1.2rem;
+  text-align: right;
+}
+.price_red {
+  color: #FF0000;
+  font-size: 3.0rem;
+  font-weight: 800;
+}
+.cost_price_img1 {
+  width: 40%;
+  padding-top: 50px;
+}
+.cost_price_img2 {
+  width: 52%;
+  padding-top: 10px;
+}
+.cost_price_img3 {
+  width: 70%;
+}
+.tax {
+	font-size:1.0rem;
+  margin-top: -10px;
+text-align: right;
+}
+.bathroom-ventilation-fan_wrap {
+  display: flex;
+  gap: 10px;
+}
+.bathroom-ventilation-fan_wrap_img {
+  width: 50%;
+  padding: 40px 0 20px;
+}
+.bathroom-ventilation-fan_wrap_txt {
+  text-align: left;
+}
+.cost_price_container_caption {
+  text-align: left;
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-top: 30px;
+}
+.section-cost h4 {
+  color: #037DD5;
+}
+.cost_price_box {
+  display: flex;
+  gap: 40px;
+  max-width: 1140px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  list-style: none;
+  width: 80%;
+  padding-top: 40px;
+}
+.cost_price_box_content {
+  width: 30%;
+}
+.cost_price_box_content2 {
+  flex: 2;
+  width: 30%;
+}
+.cost_price_wrap-pipe_img{
+	margin:20px 0 10px;
+	}
+@media(max-width:700px){
+	.cost_subttl{
+	font-size:2.0rem;
+	padding:0 20px;
+	}
+	.cost_subttl span{
+		font-size:2.4rem;
+	}
+	.cost_construction_wrap{
+	display:flex;
+	flex-direction:column;
+	}
+	.cost_construction_wrap_left, .cost_construction_wrap_right{
+		width:80%;
+	}
+	.plus_icon{
+		margin:10px 0;
+		width:35px;
+		height:35px;
+	}
+	.cost_price_container{
+		display:flex;
+		flex-direction:column;
+		gap:20px;
+	}
+	.cost_price_box{
+		display:flex;
+		flex-direction:column;
+		gap:20px;
+	}
+	.cost_price_box_content,.cost_price_box_content2{
+		width:100%;
+	}
+	.cost_construction_wrap_ttl{
+		font-size:2.4rem;
+	}
+	.cost_construction_wrap_caption{
+		font-size:2.0rem;
+		font-weight:600;
+	}
+	.cost_price_wrap img{
+		width:auto;
+	}
+	.bathroom-ventilation-fan_wrap{
+		display:flex;
+		flex-direction:column;
+		padding-top:40px;
+	}
+	.bathroom-ventilation-fan_wrap img{
+		padding:0 0 20px 0;
+	}
+}
+@media(max-width:1140px){
+	.cost_price_wrap-pipe{
+		width:70%;
+	}
+	.cost-price-wrap-pipe-container{
+	display:flex;
+	flex-direction: column;
+	padding:20px 0 10px;
+}
+}
+
+/*PC_section-costここまで */
+/*PC_section-3pointsここから*/
+.section-threepoints {
+  text-align: center;
+  margin: 0 auto;
+  max-width: 1140px;
+  width: 90%;
+  padding-bottom: 150px;
+}
+.section-threepoints h2 {
+  color: #037DD5;
+}
+.threepoints_ttl {
+  font-size: 3.2rem;
+  font-weight: 600;
+}
+.threepoints_desc {
+  list-style: none;
+  font-size: 2.4rem;
+  font-weight: 600;
+  text-align: left;
+  width: 80%;
+  margin: 0 auto;
+  padding: 40px 0 90px;
+}
+.threepoints_container {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+.threepoints_container_wrap {
+  background-color: #E9F2F9;
+  border-radius: 20px;
+  padding: 20px 30px;
+  margin: 0 auto;
+  text-align: left;
+  width: 37%;
+}
+.threepoints_container_wrap h3 {
+  font-size: 2.4rem;
+  color: #037DD5;
+  text-align: center;
+}
+.threepoints_container_wrap img {
+  padding: 20px 0;
+}
+.threepoints_caption {
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding-top: 15px;
+}
+.point-img1{
+  display: flex;
+  width: 50%;
+  gap: 10px;
+}
+.point-img2{
+  display: flex;
+  width: 50%;
+  gap: 10px;
+}
+.threepoints_caption_price {
+  text-align: right;
+}
+@media(max-width:700px){
+	.threepoints_ttl{
+		font-size:2.4rem;
+	}
+	.threepoints_container {
+		display:flex;
+		flex-direction:column;
+		gap:20px;
+	}
+	.threepoints_container li{
+		width:auto;
+		font-size:2.0rem;
+	}
+	.threepoints_desc {
+  font-size: 2.0rem;
+padding:40px 0 30px;
+	width:85%;
+}
+	.threepoints_desc li{
+		margin-bottom:10px;
+}
+}
+/*PC_section-summaryここから*/
+.section-summary {
+  background-color: #E9F2F9;
+  padding-bottom: 150px;
+}
+.section-summary h2 {
+  color: #037DD5;
+}
+.summary_contain {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  list-style: none;
+}
+.summary_contain_wrap {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 30px 30px 50px;
+  margin: 0 auto;
+  width: 80%;
+  text-align: center;
+}
+.summary_contain_wrap_txt {
+  padding: 20px 0 30px;
+  text-align: left;
+  width: 70%;
+  margin: 0 auto;
+}
+.summary_contain_wrap_caption {
+  width: 45%;
+  text-align: left;
+}
+.summary_contain_wrap_01 {
+  display: flex;
+}
+.summary_contain_wrap_01_left, .summary_contain_wrap_01_right {
+  display: flex;
+  gap: 20px;
+}
+.summary_contain_wrap_01 img {
+  width: 40%;
+}
+.summary_contain_wrap04 {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.summary_contain_wrap04_box {
+  background-color: #E9F2F9;
+  flex: 1;
+  border-radius: 20px;
+  padding: 20px 30px 50px;
+  margin: 0 auto;
+  width: 30%;
+  text-align: center;
+}
+.summary_contain_wrap04_box h4 {
+  color: #037DD5;
+  padding-bottom: 20px;
+}
+.summary_contain_wrap04_box_txt {
+  text-align: left;
+  padding-top: 10px;
+}
+@media(max-width:700px){
+	.summary_contain_wrap_01{
+		display:flex;
+		flex-direction:column;
+	}
+	.summary_contain_wrap_01_left, .summary_contain_wrap_01_right{
+		display:flex;
+		flex-direction:column;
+		width:auto;
+	}
+	.summary_contain_wrap_01_left{
+		margin-bottom:20px;
+	}
+	.summary_contain_wrap04{
+		display:flex;
+		flex-direction:column;
+	}
+	.summary_contain_wrap04 li{
+		width:auto;
+	}
+	.summary_contain_wrap_txt{
+		width:100%;
+	}
+	.summary_contain_wrap_caption{
+		width:auto;
+	}
+	.summary_contain_wrap_01 img{
+		width:auto;
+	}
+}
+/*PC_section-summaryここまで*/
+/*PC_フッターここから*/
+footer {
+  background-color: #76B2D9;
+  padding-bottom: 70px;
+}
+.footer_nav {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  color: #fff;
+  padding: 60px 0;
+}
+.footer_nav li {
+  border-left: 1px solid #fff;
+  padding-left: 60px;
+}
+.footer_nav li:first-child {
+  border-left: none;
+}
+small {
+  display: block;
+  text-align: center;
+  color: #fff;
+  font-size: 1.1rem;
+}
+@media(max-width:700px){
+	.footer_nav{
+		width:70%;
+		display:flex;
+		margin:0 auto 30px;
+		border-bottom:1px solid #ffffff;
+		padding:60px 0 20px;
+		font-size:1.2rem;
+		white-space: nowrap;
+		gap:50px;
+	}
+	.footer_nav a{
+		text-decoration: none;
+		color:#ffffff;
+	} 
+	.footer_nav li {
+  border-style:none;
+  padding:0;
+}
+	small{
+		margin-bottom:40px;
+	}
+}
+/*PC_フッターここまで*/

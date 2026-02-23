@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- メインの URL リスト -->
+  <sitemap>
+    <loc>https://fan.jimoden.jp/sitemap-main.xml</loc>
+  </sitemap>
+
+  <!-- 各事業者のサイトマップ -->
+  <sitemap>
+    <loc>https://fan.jimoden.jp/contractor/aichi/key-nex/sitemap.xml</loc>
+  </sitemap>
+
+  <sitemap>
+    <loc>https://fan.jimoden.jp/contractor/aichi/inuden/sitemap.xml</loc>
+  </sitemap>
+
+  <sitemap>
+    <loc>https://fan.jimoden.jp/contractor/aichi/matsumoto-denki/sitemap.xml</loc>
+  </sitemap>
+
+</sitemapindex>
